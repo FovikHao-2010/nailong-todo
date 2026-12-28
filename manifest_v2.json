@@ -5,10 +5,13 @@
     "name": "奶龙待办",
     "description": "腕上待办清单，点一下打勾完成，一键添加喝水、运动、学习等常用事项，数据保存在手表本地。",
     "preview": [
-      "media/f.png"
+      "media/todop1.png",
+      "media/todoip.png",
+      "media/todop2.png",
+      "media/todop3.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/f.png",
+    "cover": "media/todocover.png",
     "author": [
       {
         "name": "z6wnhnr27s",
