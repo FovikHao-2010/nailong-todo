@@ -2,16 +2,16 @@
   "item": {
     "id": "io.github.fovikhao2010.todo",
     "restype": "quick_app",
-    "name": "奶龙待办",
-    "description": "腕上待办清单，点一下打勾完成，一键添加喝水、运动、学习等常用事项，数据保存在手表本地。",
+    "name": "星芽待办",
+    "description": "星芽待办——点一下打勾，事情不落下。腕上待办清单，已完成多少一眼看清，一键添加喝水、运动、学习等常用事项，数据保存在手表本地，完全离线。星芽小精灵形象为作者原创。",
     "preview": [
-      "media/todop1.png",
-      "media/todoip.png",
-      "media/todop2.png",
-      "media/todop3.png"
+      "media/preview1.png",
+      "media/preview2.png",
+      "media/preview3.png",
+      "media/preview-ip.png"
     ],
-    "icon": "media/icon.png",
-    "cover": "media/cover-v3.png",
+    "icon": "media/icon.webp",
+    "cover": "media/cover-xingya.png",
     "author": [
       {
         "name": "z6wnhnr27s",
@@ -22,9 +22,15 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.1",
-      "file_name": "downloads/todo.rpk",
-      "versionCode": 2
+      "version": "1.1.0",
+      "file_name": "downloads/xingya-todo-v1.1.0.rpk",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "品牌更名为星芽待办，图标与界面形象换为原创星芽小精灵，功能不变。"
+        }
+      ]
     }
   },
   "ext": {}
